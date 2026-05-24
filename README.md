@@ -1,0 +1,1 @@
+For the program to work the folders "input_images" and "output_images" must be created inside "../MPI1/MPI1/" folder. The input test case images will be pasted in the input folder and the results will be found in output.

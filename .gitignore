@@ -1,0 +1,14 @@
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.db
+
+MPI1/input_images/*
+MPI1/output_images/*
+
+!MPI1/input_images/.gitkeep
+!MPI1/output_images/.gitkeep
